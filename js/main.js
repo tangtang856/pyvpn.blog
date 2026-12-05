@@ -14,7 +14,7 @@
 
   // Built-in Site Search Index (uses relative paths from rootPrefix)
   var searchIndex = [
-    { title: "首页：2026 机场推荐与 VPN 节点选购指南", url: "index.html", tag: "核心入口" },
+    { title: "首页：2027 机场推荐与 VPN 节点选购指南", url: "index.html", tag: "核心入口" },
     { title: "综合排行榜：机场节点与主流 VPN 综合排行", url: "ranking/overall/index.html", tag: "排行榜" },
     { title: "性价比排行榜：每 GB 单价与套餐成本对比", url: "ranking/value/index.html", tag: "排行榜" },
     { title: "低预算排行榜：免费与低门槛方案排行", url: "ranking/budget/index.html", tag: "排行榜" },
@@ -44,7 +44,7 @@
     { title: "Android 安卓手机代理与 VPN 教程", url: "guides/android/index.html", tag: "教程" },
     { title: "iOS iPhone Shadowrocket 与 VPN 教程", url: "guides/ios/index.html", tag: "教程" },
     { title: "macOS 苹果电脑代理与 VPN 教程", url: "guides/macos/index.html", tag: "教程" },
-    { title: "VPN 和机场有什么区别？2026 全解析", url: "blog/vpn-vs-airport-guide/index.html", tag: "文章" },
+    { title: "VPN 和机场有什么区别？2027 全解析", url: "blog/vpn-vs-airport-guide/index.html", tag: "文章" },
     { title: "如何挑选不跑路的机场？避坑清单", url: "blog/how-to-avoid-scam-airports/index.html", tag: "文章" },
     { title: "机场套餐每 GB 单价与倍率流量怎么算", url: "blog/how-to-calculate-gb-cost/index.html", tag: "文章" },
     { title: "主流代理与 VPN 协议对比（SS/VLESS/Trojan/WireGuard）", url: "blog/proxy-protocols-explained/index.html", tag: "文章" },

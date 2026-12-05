@@ -14,7 +14,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "主流流媒体支持（以节点为准）",
     advantages: ["IEPL 纯专线架构", "144GB 充足月流量", "优惠码 yxr888"],
     disadvantages: ["起步门槛高于入门中转机场"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "flashleap",
@@ -31,7 +31,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "支持日常高清流媒体",
     advantages: ["IPLC 纯专线低延迟", "150GB 月流量均衡", "优惠码 shanyue"],
     disadvantages: ["月付门槛为 ¥24"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "breezenet",
@@ -48,7 +48,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "支持 YouTube 4K 日常播放",
     advantages: ["¥8 起步享 200GB 超高性价比", "IEPL/IPLC 专线", "支持 VLESS 协议"],
     disadvantages: ["极低价高并发时段表现需实测"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "feimaoyun",
@@ -65,7 +65,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "日常高清视频播放",
     advantages: ["年付折算约 ¥7/月起", "IEPL/IPLC 与优质中转结合", "优惠码 flycat888"],
     disadvantages: ["低价需按年付折算"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "muguang",
@@ -82,7 +82,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "YouTube 4K 日常播放",
     advantages: ["专线节点架构", "120GB 起步流量充裕", "支持 VLESS 协议"],
     disadvantages: ["暂无专属优惠码"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "wuyou",
@@ -99,7 +99,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "基础流媒体支持",
     advantages: ["20 元内体验 IPLC 专线", "100GB 适合轻中度使用", "优惠码 wuyou666"],
     disadvantages: ["单 GB 成本 ¥0.19"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "lingmao",
@@ -116,7 +116,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "4K 流媒体追剧支持",
     advantages: ["IPLC 专线稳定性好", "150GB 月流量适合 4K 剧迷"],
     disadvantages: ["¥25 起步价居中"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "firefly",
@@ -133,7 +133,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "轻度影音娱乐",
     advantages: ["¥8 超低月付门槛", "优惠码 firefly"],
     disadvantages: ["60GB 流量不适合重度 4K 视频"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "kuajie",
@@ -150,7 +150,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "日常流媒体支持",
     advantages: ["全专线架构", "¥20/120GB 定价适中"],
     disadvantages: ["暂无专属优惠码"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "feiv",
@@ -167,7 +167,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "基础视频浏览",
     advantages: ["¥4.9/月极低门槛", "100GB 适合备用防断连"],
     disadvantages: ["非纯 IPLC/IEPL 专线"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "laddercloud",
@@ -184,7 +184,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "重度音视频与社交平台",
     advantages: ["优化中转与专线结合", "适合多设备分享"],
     disadvantages: ["单 GB 折算 ¥0.20"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "wavenet",
@@ -201,7 +201,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "高码率视频与大流量",
     advantages: ["自研客户端优化线路", "150GB 大流量配额"],
     disadvantages: ["¥30 起步门槛较高"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "lingdong",
@@ -218,7 +218,7 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "轻度影音娱乐",
     advantages: ["简单省心，流量均衡"],
     disadvantages: ["单 GB 成本 ¥0.20"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   },
   {
     id: "quanqiuyun",
@@ -235,6 +235,6 @@ window.PYVPN_AIRPORTS = [
     streamingSupport: "日常音视频流媒体",
     advantages: ["¥20 享 120GB 中转优化", "优惠码 tt88"],
     disadvantages: ["具体设备数以官网为准"],
-    lastVerified: "2026-12-05"
+    lastVerified: "2027-12-05"
   }
 ];
