@@ -8,7 +8,7 @@
 
   if (!selectEl || !tableWrap) return;
 
-  var selectedIds = ["yinxingren", "breezenet", "flashleap"];
+  var selectedIds = ["breezenet", "muguang", "feimaoyun"];
 
   // Populate select options
   data.forEach(function (item) {
