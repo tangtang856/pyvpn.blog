@@ -124,4 +124,72 @@
       });
     });
   }
+
+  // Contact Us Modal
+  var contactBtn = document.getElementById("contactToggle");
+  if (contactBtn) {
+    var contactOverlay = document.createElement("div");
+    contactOverlay.id = "contactOverlay";
+    contactOverlay.className = "search-overlay";
+    contactOverlay.setAttribute("role", "dialog");
+    contactOverlay.setAttribute("aria-modal", "true");
+    contactOverlay.setAttribute("aria-label", "联系我们");
+    contactOverlay.innerHTML =
+      '<div class="search-box" style="max-width:560px;">' +
+        '<div class="search-input-row" style="justify-content:space-between;">' +
+          '<strong style="font-size:1.05rem;color:#111827;">联系 pyvpn.blog · 官方沟通渠道</strong>' +
+          '<button id="contactClose" class="search-close" type="button">关闭</button>' +
+        '</div>' +
+        '<div style="padding:18px 20px 22px;">' +
+          '<p style="margin:0 0 10px;font-size:0.93rem;color:#374151;">如需<strong>品牌收录合作、套餐价格纠错、广告咨询或技术交流</strong>，请通过以下官方认证渠道联系我们，通常会在 24 小时内回复。</p>' +
+          '<div class="contact-grid">' +
+            '<div class="contact-channel">' +
+              '<strong>Gmail 官方邮箱</strong>' +
+              '<span style="font-size:0.84rem;color:#6b7280;">商务合作 / 收录申请 / 资料纠错</span>' +
+              '<code>xintangtang888@gmail.com</code>' +
+              '<div class="contact-actions">' +
+                '<a class="btn btn-primary btn-sm" href="mailto:xintangtang888@gmail.com?subject=pyvpn.blog%20%E5%95%86%E5%8A%A1%E4%B8%8E%E5%92%A8%E8%AF%A2">发送邮件</a>' +
+                '<button class="btn btn-outline btn-sm copy-btn" type="button" data-copy="xintangtang888@gmail.com">复制邮箱</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="contact-channel">' +
+              '<strong>Telegram 即时联络</strong>' +
+              '<span style="font-size:0.84rem;color:#6b7280;">在线快速沟通 / 紧急更新反馈</span>' +
+              '<code>@xintangtang</code>' +
+              '<div class="contact-actions">' +
+                '<a class="btn btn-primary btn-sm" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">打开 Telegram</a>' +
+                '<button class="btn btn-outline btn-sm copy-btn" type="button" data-copy="@xintangtang">复制账号</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<p style="margin:14px 0 0;font-size:0.82rem;color:#6b7280;">安全提示：请认准上述唯一官方账号，谨防假冒。</p>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(contactOverlay);
+
+    contactBtn.addEventListener("click", function () {
+      contactOverlay.classList.add("open");
+    });
+
+    document.getElementById("contactClose").addEventListener("click", function () {
+      contactOverlay.classList.remove("open");
+    });
+
+    contactOverlay.addEventListener("click", function (e) {
+      if (e.target === contactOverlay) contactOverlay.classList.remove("open");
+    });
+
+    contactOverlay.querySelectorAll(".copy-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var val = btn.getAttribute("data-copy");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(val).then(function () {
+            var old = btn.textContent;
+            btn.textContent = "已复制";
+            setTimeout(function () { btn.textContent = old; }, 1500);
+          });
+        }
+      });
+    });
+  }
 })();
