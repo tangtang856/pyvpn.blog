@@ -3,7 +3,7 @@ import path from "node:path";
 
 const DIST = "dist";
 const COPY_DIRS = [
-  "css", "js", "data", "recommend", "ranking", "airport",
+  "assets", "css", "js", "data", "recommend", "ranking", "airport",
   "review", "compare", "guides", "blog", "glossary",
   "about", "contact", "editorial-policy", "privacy-policy", "disclaimer"
 ];
