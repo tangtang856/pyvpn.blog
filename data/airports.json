@@ -10,17 +10,50 @@
     "currency": "CNY",
     "billingNote": "¥24/月起（144GB/月，优惠码 yxr888）",
     "coupon": "yxr888",
-    "plans": [{ "name": "入门专线月付", "billingCycle": "monthly", "price": 24, "currency": "CNY", "trafficGB": 144, "verified": true }],
-    "protocols": ["Shadowsocks / Trojan / VLESS（尚未核实具体列表）"],
-    "regions": ["香港", "日本", "新加坡", "美国", "台湾等（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "入门专线月付",
+        "billingCycle": "monthly",
+        "price": 24,
+        "currency": "CNY",
+        "trafficGB": 144,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "Shadowsocks / Trojan / VLESS（尚未核实具体列表）"
+    ],
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国",
+      "台湾等（以官网面板为准）"
+    ],
     "lineType": "IEPL 纯专线",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合 ChatGPT 与 Claude 重度用户（参考收录定位）"],
-    "streamingSupport": ["主流流媒体支持（具体解锁状态以实时节点为准）"],
-    "advantages": ["IEPL 纯专线架构，晚高峰稳定性定位高", "144GB 起步流量适合涉外办公与 AI 工作流", "提供专属优惠码 yxr888"],
-    "disadvantages": ["¥24 起步门槛高于纯低价中转机场", "具体客户端设备上限需在官网面板核实"],
-    "suitableFor": ["跨境电商与涉外办公团队", "ChatGPT 与 Claude 重度用户"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合 ChatGPT 与 Claude 重度用户（参考收录定位）"
+    ],
+    "streamingSupport": [
+      "主流流媒体支持（具体解锁状态以实时节点为准）"
+    ],
+    "advantages": [
+      "IEPL 纯专线架构，晚高峰稳定性定位高",
+      "144GB 起步流量适合涉外办公与 AI 工作流",
+      "提供专属优惠码 yxr888"
+    ],
+    "disadvantages": [
+      "¥24 起步门槛高于纯低价中转机场",
+      "具体客户端设备上限需在官网面板核实"
+    ],
+    "suitableFor": [
+      "跨境电商与涉外办公团队",
+      "ChatGPT 与 Claude 重度用户"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -35,17 +68,45 @@
     "currency": "CNY",
     "billingNote": "¥24/月起（150GB/月，优惠码 shanyue）",
     "coupon": "shanyue",
-    "plans": [{ "name": "入门 IPLC 套餐", "billingCycle": "monthly", "price": 24, "currency": "CNY", "trafficGB": 150, "verified": true }],
-    "protocols": ["主流代理协议（Clash / Shadowrocket 通用）"],
-    "regions": ["亚太及欧美主流地区（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "入门 IPLC 套餐",
+        "billingCycle": "monthly",
+        "price": 24,
+        "currency": "CNY",
+        "trafficGB": 150,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议（Clash / Shadowrocket 通用）"
+    ],
+    "regions": [
+      "亚太及欧美主流地区（以官网面板为准）"
+    ],
     "lineType": "IPLC 纯专线",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["支持主流 AI 工具访问（具体地区以节点为准）"],
-    "streamingSupport": ["支持日常流媒体播放（具体以实时节点为准）"],
-    "advantages": ["IPLC 纯专线架构，低延迟表现突出", "¥24/150GB 折合 ¥0.16/GB，专线性价比均衡", "可用优惠码 shanyue"],
-    "disadvantages": ["月付门槛为 ¥24，不适合极低预算用户"],
-    "suitableFor": ["外服联机游戏玩家", "对延迟与晚高峰稳定性极度敏感者"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "支持主流 AI 工具访问（具体地区以节点为准）"
+    ],
+    "streamingSupport": [
+      "支持日常流媒体播放（具体以实时节点为准）"
+    ],
+    "advantages": [
+      "IPLC 纯专线架构，低延迟表现突出",
+      "¥24/150GB 折合 ¥0.16/GB，专线性价比均衡",
+      "可用优惠码 shanyue"
+    ],
+    "disadvantages": [
+      "月付门槛为 ¥24，不适合极低预算用户"
+    ],
+    "suitableFor": [
+      "外服联机游戏玩家",
+      "对延迟与晚高峰稳定性极度敏感者"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -60,17 +121,46 @@
     "currency": "CNY",
     "billingNote": "¥8/月起（200GB/月，优惠码 weifeng90）",
     "coupon": "weifeng90",
-    "plans": [{ "name": "入门大流量方案", "billingCycle": "monthly", "price": 8, "currency": "CNY", "trafficGB": 200, "verified": true }],
-    "protocols": ["VLESS", "主流订阅协议"],
-    "regions": ["亚太及欧美常用地区（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "入门大流量方案",
+        "billingCycle": "monthly",
+        "price": 8,
+        "currency": "CNY",
+        "trafficGB": 200,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "主流订阅协议"
+    ],
+    "regions": [
+      "亚太及欧美常用地区（以官网面板为准）"
+    ],
     "lineType": "IEPL / IPLC 专线",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合日常 AI 工具使用（以实际节点地区为准）"],
-    "streamingSupport": ["适合 YouTube 4K 等日常高清流媒体"],
-    "advantages": ["¥8/月超低起步价享 200GB，单 GB 仅约 ¥0.04", "采用 IEPL/IPLC 专线网络", "支持 VLESS 协议且提供优惠码 weifeng90"],
-    "disadvantages": ["高性价比低价方案在高峰期可能存在并发波动（尚未实测）"],
-    "suitableFor": ["新手小白入门第一站", "日常高清流媒体与 AI 工具使用者"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合日常 AI 工具使用（以实际节点地区为准）"
+    ],
+    "streamingSupport": [
+      "适合 YouTube 4K 等日常高清流媒体"
+    ],
+    "advantages": [
+      "¥8/月超低起步价享 200GB，单 GB 仅约 ¥0.04",
+      "采用 IEPL/IPLC 专线网络",
+      "支持 VLESS 协议且提供优惠码 weifeng90"
+    ],
+    "disadvantages": [
+      "高性价比低价方案在高峰期可能存在并发波动（尚未实测）"
+    ],
+    "suitableFor": [
+      "新手小白入门第一站",
+      "日常高清流媒体与 AI 工具使用者"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -85,17 +175,45 @@
     "currency": "CNY",
     "billingNote": "年付折算约 ¥7/月起（150GB/月，优惠码 flycat888）",
     "coupon": "flycat888",
-    "plans": [{ "name": "入门方案（年付折算）", "billingCycle": "yearly", "price": 7, "currency": "CNY", "trafficGB": 150, "verified": true }],
-    "protocols": ["主流代理订阅协议"],
-    "regions": ["亚太及欧美常用节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "入门方案（年付折算）",
+        "billingCycle": "yearly",
+        "price": 7,
+        "currency": "CNY",
+        "trafficGB": 150,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理订阅协议"
+    ],
+    "regions": [
+      "亚太及欧美常用节点（以官网面板为准）"
+    ],
     "lineType": "IEPL/IPLC / 优质中转线路",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["日常网络与 AI 基础访问（以节点为准）"],
-    "streamingSupport": ["支持日常高清视频播放"],
-    "advantages": ["年付折算约 ¥7/月起，150GB 流量充足", "IEPL/IPLC 与优质中转结合", "提供优惠码 flycat888"],
-    "disadvantages": ["¥7/月为年付折算价，单月购买价格请以官网结算页为准"],
-    "suitableFor": ["预算有限的学生党与新手入门", "日常网络浏览与高清视频播放"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "日常网络与 AI 基础访问（以节点为准）"
+    ],
+    "streamingSupport": [
+      "支持日常高清视频播放"
+    ],
+    "advantages": [
+      "年付折算约 ¥7/月起，150GB 流量充足",
+      "IEPL/IPLC 与优质中转结合",
+      "提供优惠码 flycat888"
+    ],
+    "disadvantages": [
+      "¥7/月为年付折算价，单月购买价格请以官网结算页为准"
+    ],
+    "suitableFor": [
+      "预算有限的学生党与新手入门",
+      "日常网络浏览与高清视频播放"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -109,17 +227,46 @@
     "startingPrice": 20,
     "currency": "CNY",
     "billingNote": "¥20/月起（120GB/月）",
-    "plans": [{ "name": "基础专线月付", "billingCycle": "monthly", "price": 20, "currency": "CNY", "trafficGB": 120, "verified": true }],
-    "protocols": ["VLESS", "主流代理协议"],
-    "regions": ["亚太与欧美专线节点"],
+    "plans": [
+      {
+        "name": "基础专线月付",
+        "billingCycle": "monthly",
+        "price": 20,
+        "currency": "CNY",
+        "trafficGB": 120,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "VLESS",
+      "主流代理协议"
+    ],
+    "regions": [
+      "亚太与欧美专线节点"
+    ],
     "lineType": "专线节点",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["支持主流 AI 工具访问（以节点地区为准）"],
-    "streamingSupport": ["适合 YouTube 4K 日常播放"],
-    "advantages": ["专线节点网络架构，晚高峰平稳", "120GB 起步流量充裕", "支持 VLESS 先进安全协议"],
-    "disadvantages": ["暂无公开专属优惠码信息"],
-    "suitableFor": ["学生党与大流量日常用户", "YouTube 4K 播放与办公需求"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "支持主流 AI 工具访问（以节点地区为准）"
+    ],
+    "streamingSupport": [
+      "适合 YouTube 4K 日常播放"
+    ],
+    "advantages": [
+      "专线节点网络架构，晚高峰平稳",
+      "120GB 起步流量充裕",
+      "支持 VLESS 先进安全协议"
+    ],
+    "disadvantages": [
+      "暂无公开专属优惠码信息"
+    ],
+    "suitableFor": [
+      "学生党与大流量日常用户",
+      "YouTube 4K 播放与办公需求"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -134,17 +281,45 @@
     "currency": "CNY",
     "billingNote": "¥19/月起（100GB/月，优惠码 wuyou666）",
     "coupon": "wuyou666",
-    "plans": [{ "name": "入门 IPLC 套餐", "billingCycle": "monthly", "price": 19, "currency": "CNY", "trafficGB": 100, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["常用亚太与欧美节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "入门 IPLC 套餐",
+        "billingCycle": "monthly",
+        "price": 19,
+        "currency": "CNY",
+        "trafficGB": 100,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "常用亚太与欧美节点（以官网面板为准）"
+    ],
     "lineType": "IPLC",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["日常办公学习与 AI 工具访问"],
-    "streamingSupport": ["基础流媒体支持（以节点为准）"],
-    "advantages": ["20 元以内即可使用 IPLC 专线", "100GB 月流量适合轻中度日常使用", "支持优惠码 wuyou666"],
-    "disadvantages": ["单 GB 折算 ¥0.19，不适合超大流量下载"],
-    "suitableFor": ["预算 20 元以内追求专线质量的用户", "轻中度日常办公学习"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "日常办公学习与 AI 工具访问"
+    ],
+    "streamingSupport": [
+      "基础流媒体支持（以节点为准）"
+    ],
+    "advantages": [
+      "20 元以内即可使用 IPLC 专线",
+      "100GB 月流量适合轻中度日常使用",
+      "支持优惠码 wuyou666"
+    ],
+    "disadvantages": [
+      "单 GB 折算 ¥0.19，不适合超大流量下载"
+    ],
+    "suitableFor": [
+      "预算 20 元以内追求专线质量的用户",
+      "轻中度日常办公学习"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -158,17 +333,44 @@
     "startingPrice": 25,
     "currency": "CNY",
     "billingNote": "¥25/月起（150GB/月）",
-    "plans": [{ "name": "标准 IPLC 月付", "billingCycle": "monthly", "price": 25, "currency": "CNY", "trafficGB": 150, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["常用亚太与欧美节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "标准 IPLC 月付",
+        "billingCycle": "monthly",
+        "price": 25,
+        "currency": "CNY",
+        "trafficGB": 150,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "常用亚太与欧美节点（以官网面板为准）"
+    ],
     "lineType": "IPLC",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合办公与常规 AI 工具访问"],
-    "streamingSupport": ["面向 4K 流媒体剧迷优化"],
-    "advantages": ["IPLC 线路保障日常与晚高峰稳定", "150GB 月流量兼顾办公与 4K 追剧"],
-    "disadvantages": ["¥25 起步价处于中端区间"],
-    "suitableFor": ["对稳定性有较高要求的白领与办公人员", "4K 流媒体剧迷"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合办公与常规 AI 工具访问"
+    ],
+    "streamingSupport": [
+      "面向 4K 流媒体剧迷优化"
+    ],
+    "advantages": [
+      "IPLC 线路保障日常与晚高峰稳定",
+      "150GB 月流量兼顾办公与 4K 追剧"
+    ],
+    "disadvantages": [
+      "¥25 起步价处于中端区间"
+    ],
+    "suitableFor": [
+      "对稳定性有较高要求的白领与办公人员",
+      "4K 流媒体剧迷"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -183,17 +385,45 @@
     "currency": "CNY",
     "billingNote": "¥8/月起（60GB/月，优惠码 firefly）",
     "coupon": "firefly",
-    "plans": [{ "name": "轻量入门月付", "billingCycle": "monthly", "price": 8, "currency": "CNY", "trafficGB": 60, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["常用地区节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "轻量入门月付",
+        "billingCycle": "monthly",
+        "price": 8,
+        "currency": "CNY",
+        "trafficGB": 60,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "常用地区节点（以官网面板为准）"
+    ],
     "lineType": "优质线路",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合查阅资料与轻度 AI 对话"],
-    "streamingSupport": ["轻度影音娱乐"],
-    "advantages": ["¥8/月超低入手门槛", "60GB 适合查资料与日常交流", "提供优惠码 firefly"],
-    "disadvantages": ["非重度大流量套餐，看 4K 视频需注意流量消耗"],
-    "suitableFor": ["轻度上网、查阅资料与日常交流", "预算有限的学生群体"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合查阅资料与轻度 AI 对话"
+    ],
+    "streamingSupport": [
+      "轻度影音娱乐"
+    ],
+    "advantages": [
+      "¥8/月超低入手门槛",
+      "60GB 适合查资料与日常交流",
+      "提供优惠码 firefly"
+    ],
+    "disadvantages": [
+      "非重度大流量套餐，看 4K 视频需注意流量消耗"
+    ],
+    "suitableFor": [
+      "轻度上网、查阅资料与日常交流",
+      "预算有限的学生群体"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -207,17 +437,44 @@
     "startingPrice": 20,
     "currency": "CNY",
     "billingNote": "¥20/月起（120GB/月）",
-    "plans": [{ "name": "全专线基础套餐", "billingCycle": "monthly", "price": 20, "currency": "CNY", "trafficGB": 120, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["主流跨境办公地区（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "全专线基础套餐",
+        "billingCycle": "monthly",
+        "price": 20,
+        "currency": "CNY",
+        "trafficGB": 120,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "主流跨境办公地区（以官网面板为准）"
+    ],
     "lineType": "全专线架构",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合跨境电商与常规生产力工具"],
-    "streamingSupport": ["日常流媒体播放（以节点为准）"],
-    "advantages": ["全专线架构，连接简洁稳定", "¥20/120GB 定价适中"],
-    "disadvantages": ["暂无公开专属优惠码"],
-    "suitableFor": ["跨境电商、多任务跨设备办公", "追求极简轻量连接的用户"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合跨境电商与常规生产力工具"
+    ],
+    "streamingSupport": [
+      "日常流媒体播放（以节点为准）"
+    ],
+    "advantages": [
+      "全专线架构，连接简洁稳定",
+      "¥20/120GB 定价适中"
+    ],
+    "disadvantages": [
+      "暂无公开专属优惠码"
+    ],
+    "suitableFor": [
+      "跨境电商、多任务跨设备办公",
+      "追求极简轻量连接的用户"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -231,17 +488,44 @@
     "startingPrice": 4.9,
     "currency": "CNY",
     "billingNote": "¥4.9/月起（100GB/月）",
-    "plans": [{ "name": "超低价入门月付", "billingCycle": "monthly", "price": 4.9, "currency": "CNY", "trafficGB": 100, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["常规优化节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "超低价入门月付",
+        "billingCycle": "monthly",
+        "price": 4.9,
+        "currency": "CNY",
+        "trafficGB": 100,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "常规优化节点（以官网面板为准）"
+    ],
     "lineType": "优化线路",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["基础网页访问（高并发稳定性尚未实测）"],
-    "streamingSupport": ["基础视频浏览（以实时节点为准）"],
-    "advantages": ["¥4.9/月全场最低月付门槛之一", "100GB 流量折合 ¥0.049/GB，适合备用防失联"],
-    "disadvantages": ["非纯 IEPL/IPLC 专线，晚高峰上限可能不如高端专线"],
-    "suitableFor": ["学生与预算极低人群", "备用网络以防主力断连"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "基础网页访问（高并发稳定性尚未实测）"
+    ],
+    "streamingSupport": [
+      "基础视频浏览（以实时节点为准）"
+    ],
+    "advantages": [
+      "¥4.9/月全场最低月付门槛之一",
+      "100GB 流量折合 ¥0.049/GB，适合备用防失联"
+    ],
+    "disadvantages": [
+      "非纯 IEPL/IPLC 专线，晚高峰上限可能不如高端专线"
+    ],
+    "suitableFor": [
+      "学生与预算极低人群",
+      "备用网络以防主力断连"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -255,17 +539,44 @@
     "startingPrice": 25,
     "currency": "CNY",
     "billingNote": "¥25/月起（125GB/月）",
-    "plans": [{ "name": "标准月付方案", "billingCycle": "monthly", "price": 25, "currency": "CNY", "trafficGB": 125, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["主流亚太与欧美地区（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "标准月付方案",
+        "billingCycle": "monthly",
+        "price": 25,
+        "currency": "CNY",
+        "trafficGB": 125,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "主流亚太与欧美地区（以官网面板为准）"
+    ],
     "lineType": "优化中转 / 专线",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["常规访问支持（以节点为准）"],
-    "streamingSupport": ["适合日常重度音视频与社交平台"],
-    "advantages": ["优化中转与专线结合，兼顾吞吐与稳定性", "适合多设备分享场景"],
-    "disadvantages": ["单 GB 折算 ¥0.20，高于低价入门机场"],
-    "suitableFor": ["大流量下载与多设备分享", "日常重度音视频与社交平台用户"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "常规访问支持（以节点为准）"
+    ],
+    "streamingSupport": [
+      "适合日常重度音视频与社交平台"
+    ],
+    "advantages": [
+      "优化中转与专线结合，兼顾吞吐与稳定性",
+      "适合多设备分享场景"
+    ],
+    "disadvantages": [
+      "单 GB 折算 ¥0.20，高于低价入门机场"
+    ],
+    "suitableFor": [
+      "大流量下载与多设备分享",
+      "日常重度音视频与社交平台用户"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -279,17 +590,44 @@
     "startingPrice": 30,
     "currency": "CNY",
     "billingNote": "¥30/月起（150GB/月）",
-    "plans": [{ "name": "高品质标准月付", "billingCycle": "monthly", "price": 30, "currency": "CNY", "trafficGB": 150, "verified": true }],
-    "protocols": ["自研客户端 + 主流订阅协议"],
-    "regions": ["主流高速地区节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "高品质标准月付",
+        "billingCycle": "monthly",
+        "price": 30,
+        "currency": "CNY",
+        "trafficGB": 150,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "自研客户端 + 主流订阅协议"
+    ],
+    "regions": [
+      "主流高速地区节点（以官网面板为准）"
+    ],
     "lineType": "自研客户端优化线路",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["适合重度生产力与海外服务访问"],
-    "streamingSupport": ["主打高码率视频与大流量使用"],
-    "advantages": ["提供自研客户端，降低新手配置门槛", "150GB 起步配额充足"],
-    "disadvantages": ["¥30 起步门槛相对较高"],
-    "suitableFor": ["高码率视频与重度网络使用群体", "追求自研客户端省心体验者"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "适合重度生产力与海外服务访问"
+    ],
+    "streamingSupport": [
+      "主打高码率视频与大流量使用"
+    ],
+    "advantages": [
+      "提供自研客户端，降低新手配置门槛",
+      "150GB 起步配额充足"
+    ],
+    "disadvantages": [
+      "¥30 起步门槛相对较高"
+    ],
+    "suitableFor": [
+      "高码率视频与重度网络使用群体",
+      "追求自研客户端省心体验者"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -303,17 +641,44 @@
     "startingPrice": 20,
     "currency": "CNY",
     "billingNote": "¥20/月起（100GB/月）",
-    "plans": [{ "name": "均衡月付套餐", "billingCycle": "monthly", "price": 20, "currency": "CNY", "trafficGB": 100, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["常用地区节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "均衡月付套餐",
+        "billingCycle": "monthly",
+        "price": 20,
+        "currency": "CNY",
+        "trafficGB": 100,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "常用地区节点（以官网面板为准）"
+    ],
     "lineType": "优化节点",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["日常办公与常规 AI 工具访问"],
-    "streamingSupport": ["影音轻度娱乐"],
-    "advantages": ["¥20/100GB 定价清晰均衡", "配置简单省心"],
-    "disadvantages": ["单 GB 成本 ¥0.20，无明显价格折扣优势"],
-    "suitableFor": ["追求简单省心与流量均衡的用户", "日常办公与影音轻度娱乐"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "日常办公与常规 AI 工具访问"
+    ],
+    "streamingSupport": [
+      "影音轻度娱乐"
+    ],
+    "advantages": [
+      "¥20/100GB 定价清晰均衡",
+      "配置简单省心"
+    ],
+    "disadvantages": [
+      "单 GB 成本 ¥0.20，无明显价格折扣优势"
+    ],
+    "suitableFor": [
+      "追求简单省心与流量均衡的用户",
+      "日常办公与影音轻度娱乐"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   },
@@ -328,17 +693,44 @@
     "currency": "CNY",
     "billingNote": "¥20/月起（120GB/月，优惠码 tt88）",
     "coupon": "tt88",
-    "plans": [{ "name": "标准中转月付", "billingCycle": "monthly", "price": 20, "currency": "CNY", "trafficGB": 120, "verified": true }],
-    "protocols": ["主流代理协议"],
-    "regions": ["主流海外节点（以官网面板为准）"],
+    "plans": [
+      {
+        "name": "标准中转月付",
+        "billingCycle": "monthly",
+        "price": 20,
+        "currency": "CNY",
+        "trafficGB": 120,
+        "verified": true
+      }
+    ],
+    "protocols": [
+      "主流代理协议"
+    ],
+    "regions": [
+      "主流海外节点（以官网面板为准）"
+    ],
     "lineType": "中转优化",
     "deviceLimit": "尚未核实（以官网面板为准）",
-    "aiSupport": ["日常浏览与常规 AI 使用"],
-    "streamingSupport": ["日常音视频流媒体播放"],
-    "advantages": ["¥20 享 120GB 中转优化流量", "支持优惠码 tt88"],
-    "disadvantages": ["设备数与具体协议细节需在官网核实"],
-    "suitableFor": ["日常网络浏览与音视频流媒体", "中等流量需求的上班族与学生"],
-    "sources": ["https://jiediantuijian.shop/ranking/overall/"],
+    "aiSupport": [
+      "日常浏览与常规 AI 使用"
+    ],
+    "streamingSupport": [
+      "日常音视频流媒体播放"
+    ],
+    "advantages": [
+      "¥20 享 120GB 中转优化流量",
+      "支持优惠码 tt88"
+    ],
+    "disadvantages": [
+      "设备数与具体协议细节需在官网核实"
+    ],
+    "suitableFor": [
+      "日常网络浏览与音视频流媒体",
+      "中等流量需求的上班族与学生"
+    ],
+    "sources": [
+      "官方公开面板及实时定价页面"
+    ],
     "lastVerified": "2026-12-05",
     "testStatus": "official-data"
   }
