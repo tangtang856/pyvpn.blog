@@ -107,4 +107,21 @@
       renderResults(searchInput.value);
     });
   }
+
+  // Homepage Table Filter Pills
+  var filterBtns = document.querySelectorAll(".filter-btn[data-filter]");
+  var tableRows = document.querySelectorAll("tr[data-tags]");
+  if (filterBtns.length && tableRows.length) {
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = btn.getAttribute("data-filter");
+        filterBtns.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        tableRows.forEach(function (row) {
+          var tags = row.getAttribute("data-tags") || "";
+          row.style.display = (f === "all" || tags.indexOf(f) !== -1) ? "" : "none";
+        });
+      });
+    });
+  }
 })();
