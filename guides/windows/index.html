@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows电脑VPN与Clash代理客户端配置教程（2026图文版） - pyvpn.blog</title>
+  <meta name="description" content="Windows 10/11 配置 Clash Verge Rev、v2rayN 与官方 VPN 客户端的完整步骤，包含系统代理、TUN 模式与分流规则说明。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pyvpn.blog/guides/windows/">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://pyvpn.blog/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://pyvpn.blog/guides/windows/"},{"@type":"ListItem","position":3,"name":"Windows 代理客户端与 VPN 配置教程","item":"https://pyvpn.blog/guides/windows/"}]},
+    {"@type":"Article","headline":"Windows 代理客户端与 VPN 配置教程","dateModified":"2026-12-05","author":{"@type":"Organization","name":"pyvpn.blog"}}
+  ]}
+  </script>
+</head>
+<body data-root="../../">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">PY</span><span>pyvpn.blog</span></a>
+      <nav id="mainNav" class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+        <a href="../../recommend/beginner/index.html">机场推荐</a>
+        <a href="../../ranking/overall/index.html">机场排行</a>
+        <a href="../../review/proton-vpn/index.html">机场评测</a>
+        <a href="../../compare/index.html">机场对比</a>
+        <a class="active" href="../../guides/windows/index.html">使用教程</a>
+        <a href="../../blog/vpn-vs-airport-guide/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button id="searchToggle" class="btn-search" type="button">搜索</button>
+        <button id="menuToggle" class="btn-menu" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="面包屑导航"><a href="../../index.html">首页</a> / <span>使用教程</span> / <span>Windows 代理客户端与 VPN 配置教程</span></nav>
+    <div class="article-layout">
+      <article class="article-body">
+        <span class="badge badge-blue">客户端教程</span>
+        <h1 style="margin-top:10px;">Windows 代理客户端与 VPN 配置教程</h1>
+        <div class="article-meta"><span>发布与更新：2026-12-05</span><span>平台：WINDOWS</span></div>
+        <div class="callout"><strong>一句话总结：</strong>Windows 端使用机场订阅推荐开源的 <strong>Clash Verge Rev</strong>（基于 Mihomo 内核）或 <strong>v2rayN</strong>；若使用商业 VPN，直接从官网下载安装程序即可。</div>
+      <h2>一、常见客户端选择</h2>
+      <ul>
+        <li><strong>Clash Verge Rev：</strong>界面现代、支持 Mihomo (Clash.Meta) 内核，原生支持 VLESS Reality、Hysteria2 与 Trojan。</li>
+        <li><strong>v2rayN：</strong>轻量经典，适合多协议单节点调试与本地端口转发。</li>
+        <li><strong>官方 VPN 客户端：</strong>如 Proton VPN、Mullvad、Windscribe 均提供独立 Windows 安装包，安装后登录即可一键连接。</li>
+      </ul>
+      <h2>二、机场订阅导入 4 步流程</h2>
+      <ol>
+        <li>从已核实的服务商后台复制 <a href="../../glossary/subscription-link/index.html">订阅链接（Subscription URL）</a>。</li>
+        <li>打开 Clash Verge Rev，进入“配置 / Profiles”，粘贴链接并点击导入。</li>
+        <li>在“代理 / Proxies”中选择规则模式（Rule）并挑选低延迟且倍率合理的节点（注意查看 <a href="../../glossary/traffic-multiplier/index.html">流量倍率说明</a>）。</li>
+        <li>在“设置”中开启“系统代理（System Proxy）”；若需要让游戏或终端命令行走代理，可开启“TUN 模式”。</li>
+      </ol>
+      <h2>三、常见问题排查</h2>
+      <p>如果开启系统代理后网页仍打不开，请检查系统时间是否与网络时间同步（TLS 协议对时间误差敏感），并确认浏览器未安装冲突的旧代理插件。</p>
+      </article>
+      <aside class="sidebar">
+        <div class="sidebar-box">
+          <h3>全平台教程</h3>
+          <ul class="sidebar-list"><li><a href="../windows/index.html">Windows 代理客户端与 VPN 配置教程</a></li><li><a href="../android/index.html">Android 安卓端代理与 VPN 使用教程</a></li><li><a href="../ios/index.html">iOS iPhone 客户端配置与美区账号说明</a></li><li><a href="../macos/index.html">macOS 苹果电脑代理与 VPN 配置教程</a></li></ul>
+        </div>
+        <div class="sidebar-box">
+          <h3>相关基础知识</h3>
+          <ul class="sidebar-list">
+            <li><a href="../../glossary/what-is-vpn/index.html">什么是 VPN？</a></li>
+            <li><a href="../../glossary/subscription-link/index.html">什么是订阅链接？</a></li>
+            <li><a href="../../glossary/traffic-multiplier/index.html">什么是流量倍率？</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 pyvpn.blog · <a href="../../editorial-policy/index.html">编辑政策</a> · <a href="../../disclaimer/index.html">免责声明</a></span>
+        <span><a href="../../sitemap-index.xml">Sitemap</a></span>
+      </div>
+    </div>
+  </footer>
+  <div id="searchOverlay" class="search-overlay" role="dialog" aria-modal="true" aria-label="站内搜索"><div class="search-box"><div class="search-input-row"><input id="searchInput" type="search" placeholder="搜索关键词..."><button id="searchClose" class="search-close" type="button">关闭</button></div><div id="searchResults" class="search-results"></div></div></div>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

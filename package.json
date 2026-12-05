@@ -1,0 +1,14 @@
+{
+  "name": "pyvpn-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "pyvpn.blog - 中文机场推荐、机场节点、性价比机场与VPN评测资讯站（纯静态HTML+原生CSS）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "audit": "node scripts/audit-seo.mjs && node scripts/check-links.mjs && node scripts/validate-content.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:links": "node scripts/check-links.mjs",
+    "audit:content": "node scripts/validate-content.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  }
+}

@@ -1,0 +1,292 @@
+[
+  {
+    "id": "mullvad",
+    "name": "Mullvad VPN",
+    "slug": "mullvad",
+    "description": "总部位于瑞典的开源隐私 VPN 服务，以固定 €5/月定价、无需邮箱的随机账号机制和透明安全审计著称。",
+    "category": "commercial-vpn",
+    "officialUrl": "https://mullvad.net/",
+    "startingPrice": 5,
+    "currency": "EUR",
+    "billingNote": "固定 €5/月，无长期捆绑涨价",
+    "plans": [
+      {
+        "name": "标准月付方案",
+        "billingCycle": "monthly",
+        "price": 5,
+        "currency": "EUR",
+        "trafficGB": null,
+        "deviceLimit": "5 台设备",
+        "verified": true
+      }
+    ],
+    "protocols": ["WireGuard", "OpenVPN", "Shadowsocks 桥接混淆"],
+    "regions": ["欧洲", "北美", "亚太（日本/新加坡/香港等）"],
+    "lineType": "标准商用服务器直连（支持 WireGuard 多跳与 Shadowsocks 混淆）",
+    "deviceLimit": "5 台设备同时在线",
+    "aiSupport": ["尚未核实（常规数据中心 IP，部分 AI 平台可能触发验证）"],
+    "streamingSupport": ["官方不以流媒体解锁为卖点，部分地区可能受限"],
+    "advantages": [
+      "价格透明：所有时长统一 €5/月，加密货币支付享 10% 折扣",
+      "极高匿名性：无需邮箱注册，支持现金与 Monero 支付",
+      "客户端开源并定期接受第三方独立安全审计",
+      "原生支持 WireGuard 与多跳（Multihop）连接"
+    ],
+    "disadvantages": [
+      "不提供免费试用，也不以解锁 Netflix 等流媒体为主打",
+      "直连线路在复杂网络环境下的连通性需结合混淆配置，无大陆专属 IEPL 优化"
+    ],
+    "suitableFor": ["高度重视隐私与匿名的用户", "开源软件爱好者", "海外办公与日常加密"],
+    "sources": ["https://mullvad.net/en/pricing", "https://mullvad.net/en/help"],
+    "lastVerified": "2026-12-05",
+    "testStatus": "official-data"
+  },
+  {
+    "id": "proton-vpn",
+    "name": "Proton VPN",
+    "slug": "proton-vpn",
+    "description": "由瑞士 Proton AG 运营的开源隐私 VPN，提供少见的真正不限流量免费版以及具备 Stealth 抗审查协议的 Plus 付费版。",
+    "category": "commercial-vpn",
+    "officialUrl": "https://protonvpn.com/",
+    "startingPrice": 0,
+    "currency": "USD",
+    "billingNote": "免费版 $0；Plus 月付 $9.99，2年期约 $3.49/月",
+    "plans": [
+      {
+        "name": "Proton Free 免费版",
+        "billingCycle": "free",
+        "price": 0,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "1 台设备",
+        "verified": true
+      },
+      {
+        "name": "Proton VPN Plus（月付）",
+        "billingCycle": "monthly",
+        "price": 9.99,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "10 台设备",
+        "verified": true
+      },
+      {
+        "name": "Proton VPN Plus（2年期折算）",
+        "billingCycle": "biannual",
+        "price": 3.49,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "10 台设备",
+        "verified": true
+      }
+    ],
+    "protocols": ["WireGuard", "OpenVPN (UDP/TCP)", "Stealth 抗审查协议"],
+    "regions": ["140+ 国家与地区（官方公布）"],
+    "lineType": "商用高速网络（含 Secure Core 多跳节点与 Stealth 伪装）",
+    "deviceLimit": "免费版 1 台 / Plus 版 10 台设备",
+    "aiSupport": ["Plus 版节点数量多，实际连通性尚未实测"],
+    "streamingSupport": ["Plus 版官方标注支持 Netflix、Disney+、Prime Video 等主流流媒体；免费版不支持"],
+    "advantages": [
+      "提供真正不限流量的永久免费版（无流量上限，无广告）",
+      "自研 Stealth 协议将流量伪装为普通 HTTPS，提升受限网络穿透能力",
+      "瑞士隐私法律管辖，全平台客户端开源且经过独立审计",
+      "Plus 版支持 10 台设备及 NetShield 广告拦截"
+    ],
+    "disadvantages": [
+      "免费版仅限 1 台设备且无法手动指定国家，不支持流媒体与 P2P",
+      "单月订阅 $9.99 价格偏高，低价需绑定 2 年周期"
+    ],
+    "suitableFor": ["需要可靠免费备用的新手", "注重瑞士隐私法的用户", "多设备流媒体用户（Plus 版）"],
+    "sources": ["https://protonvpn.com/pricing", "https://protonvpn.com/support"],
+    "lastVerified": "2026-12-05",
+    "testStatus": "official-data"
+  },
+  {
+    "id": "windscribe",
+    "name": "Windscribe",
+    "slug": "windscribe",
+    "description": "加拿大老牌 VPN 服务商，提供每月 10GB 免费额度、独特的按地区 $3 起自定义套餐（Build-A-Plan）以及不限同时在线设备数。",
+    "category": "commercial-vpn",
+    "officialUrl": "https://windscribe.com/",
+    "startingPrice": 0,
+    "currency": "USD",
+    "billingNote": "免费版 10GB/月；Build-A-Plan $3/月起；Pro $9/月（年付 $69）",
+    "plans": [
+      {
+        "name": "免费版（验证邮箱）",
+        "billingCycle": "free",
+        "price": 0,
+        "currency": "USD",
+        "trafficGB": 10,
+        "deviceLimit": "不限设备",
+        "verified": true
+      },
+      {
+        "name": "Build-A-Plan 自定义入门",
+        "billingCycle": "monthly",
+        "price": 3,
+        "currency": "USD",
+        "trafficGB": 20,
+        "multiplierNote": "每选1个地区 $1/10GB（最低消费 $3）",
+        "deviceLimit": "不限设备",
+        "verified": true
+      },
+      {
+        "name": "Pro 专业版（月付）",
+        "billingCycle": "monthly",
+        "price": 9,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "不限设备",
+        "verified": true
+      },
+      {
+        "name": "Pro 专业版（年付折算）",
+        "billingCycle": "yearly",
+        "price": 5.75,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "不限设备",
+        "verified": true
+      }
+    ],
+    "protocols": ["WireGuard", "IKEv2", "OpenVPN", "Stealth (Stunnel)", "WStunnel"],
+    "regions": ["69+ 国家 / 112+ 城市（Pro 版）"],
+    "lineType": "商用多协议网络（含 Stealth 与 WStunnel 抗封锁回落）",
+    "deviceLimit": "不限同时连接设备数",
+    "aiSupport": ["提供多国节点与住宅风格 IP 选项（具体稳定性尚未实测）"],
+    "streamingSupport": ["Pro 版官方支持主流流媒体解锁（具体地区可用性需实测）"],
+    "advantages": [
+      "验证邮箱即可获得每月 10GB 免费流量且不限设备数",
+      "Build-A-Plan 允许最低 $3/月 按需购买指定国家节点，适合低预算用户",
+      "支持 Stealth 与 WStunnel 等多种抗深度包检测（DPI）协议",
+      "内置 R.O.B.E.R.T. DNS 级广告与恶意域名过滤"
+    ],
+    "disadvantages": [
+      "总部位于加拿大（五眼联盟成员国），对极端隐私诉求者不够理想",
+      "自定义套餐若选择过多地区，总价会接近甚至超过 Pro 版"
+    ],
+    "suitableFor": ["低预算按需选区用户", "多设备家庭共享", "需要免费 10GB 备用的用户"],
+    "sources": ["https://windscribe.com/upgrade", "https://windscribe.com/features"],
+    "lastVerified": "2026-12-05",
+    "testStatus": "official-data"
+  },
+  {
+    "id": "ivpn",
+    "name": "IVPN",
+    "slug": "ivpn",
+    "description": "直布罗陀注册的高透明度隐私 VPN，支持 1 周短租体验、抗量子 WireGuard 密钥交换以及 Multi-hop 多跳路由。",
+    "category": "commercial-vpn",
+    "officialUrl": "https://www.ivpn.net/",
+    "startingPrice": 2,
+    "currency": "USD",
+    "billingNote": "Standard 1周 $2 / 月付 $6 / 年付 $60；Pro 1周 $4 / 月付 $10",
+    "plans": [
+      {
+        "name": "IVPN Standard（1周体验）",
+        "billingCycle": "weekly",
+        "price": 2,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "5 台设备",
+        "verified": true
+      },
+      {
+        "name": "IVPN Standard（月付）",
+        "billingCycle": "monthly",
+        "price": 6,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "5 台设备",
+        "verified": true
+      },
+      {
+        "name": "IVPN Pro Suite（月付）",
+        "billingCycle": "monthly",
+        "price": 10,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "10 台设备",
+        "verified": true
+      }
+    ],
+    "protocols": ["WireGuard（抗量子）", "OpenVPN", "IKEv2", "V2Ray/obfsproxy 混淆"],
+    "regions": ["全球 30+ 国家主流节点"],
+    "lineType": "隐私优先直连与多跳（Multi-hop）网络",
+    "deviceLimit": "Standard 5 台 / Pro 10 台",
+    "aiSupport": ["常规商用 IP（AI 平台兼容性尚未实测）"],
+    "streamingSupport": ["官方明确声明不专门针对 Netflix 等流媒体解锁做优化"],
+    "advantages": [
+      "提供 $2 一周短租方案，极适合临时测试或短期出差",
+      "支持抗量子 WireGuard、Multi-hop 与内置混淆",
+      "不依赖夸张营销返佣，每年公开独立安全审计报告"
+    ],
+    "disadvantages": [
+      "服务器国家数量少于大型商业 VPN，不主打流媒体解锁",
+      "无免费版本，按月价格处于中等水平"
+    ],
+    "suitableFor": ["安全工程师与极客", "需要短期 $2 试用方案的用户", "反感营销套路的隐私用户"],
+    "sources": ["https://www.ivpn.net/pricing/", "https://www.ivpn.net/knowledgebase/"],
+    "lastVerified": "2026-12-05",
+    "testStatus": "official-data"
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark",
+    "slug": "surfshark",
+    "description": "主打无限设备连接数与长周期高性价比的商业 VPN，覆盖 100 个国家 4500+ 台纯内存（RAM-only）服务器。",
+    "category": "commercial-vpn",
+    "officialUrl": "https://surfshark.com/",
+    "startingPrice": 2.49,
+    "currency": "USD",
+    "billingNote": "Starter 24个月约 $2.49/月；12个月约 $3.39/月；单月 $16.45/月",
+    "plans": [
+      {
+        "name": "Starter（24个月折算）",
+        "billingCycle": "biannual",
+        "price": 2.49,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "不限设备",
+        "verified": true
+      },
+      {
+        "name": "Starter（12个月折算）",
+        "billingCycle": "yearly",
+        "price": 3.39,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "不限设备",
+        "verified": true
+      },
+      {
+        "name": "Starter（单月付）",
+        "billingCycle": "monthly",
+        "price": 16.45,
+        "currency": "USD",
+        "trafficGB": null,
+        "deviceLimit": "不限设备",
+        "verified": true
+      }
+    ],
+    "protocols": ["WireGuard", "OpenVPN (UDP/TCP)", "IKEv2/IPsec"],
+    "regions": ["100 个国家与地区（4500+ RAM-only 服务器）"],
+    "lineType": "商业 CDN/10Gbps 节点网络（无专门大陆优化专线）",
+    "deviceLimit": "不限同时连接设备数",
+    "aiSupport": ["节点覆盖广，可切换多国 IP（国内直连稳定性尚未实测）"],
+    "streamingSupport": ["官方支持 Netflix、Hulu、BBC iPlayer、Disney+ 等主流流媒体"],
+    "advantages": [
+      "不限同时连接设备数，性价比在长周期家庭共享中突出",
+      "全部服务器采用 RAM-only 无硬盘架构，支持 30 天退款保证",
+      "流媒体与海外跨区支持完善"
+    ],
+    "disadvantages": [
+      "单月购买价格高达 $16.45，仅长周期首购具备价格优势且续费会恢复标准价",
+      "在严格网络审查环境下，直连穿透能力不如专用混淆代理机场"
+    ],
+    "suitableFor": ["多设备家庭或合租用户", "海外留学生流媒体解锁", "愿意绑定 1-2 年周期的用户"],
+    "sources": ["https://surfshark.com/pricing", "https://surfshark.com/features"],
+    "lastVerified": "2026-12-05",
+    "testStatus": "official-data"
+  }
+]

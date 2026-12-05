@@ -1,0 +1,32 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+机场推荐,Commercial Investigation,https://pyvpn.blog/,Homepage (Pillar),P0,2026机场推荐与VPN节点选购指南｜性价比机场排行与评测 - pyvpn.blog,2026 机场推荐与 VPN 节点选购指南
+机场节点,Informational / Commercial,https://pyvpn.blog/ranking/overall/,Ranking Page,P0,机场节点综合排行榜（2026官方核验版）- pyvpn.blog,机场节点与主流 VPN 综合排行榜
+性价比机场,Commercial Investigation,https://pyvpn.blog/ranking/value/,Ranking Page,P0,2026性价比机场排行榜：每GB单价与套餐成本透明对比 - pyvpn.blog,2026 性价比机场与套餐成本排行榜
+梯子推荐,Commercial Investigation,https://pyvpn.blog/recommend/beginner/,Topic Page,P0,2026新手梯子推荐：零基础挑选稳定工具与避坑指南 - pyvpn.blog,2026 新手梯子推荐与入门选择指南
+vpn,Informational / Navigational,https://pyvpn.blog/glossary/what-is-vpn/,Glossary Page,P1,VPN是什么意思？工作原理、协议类型与机场代理区别详解 - pyvpn.blog,VPN 是什么？工作原理与代理工具对比
+vpn机场,Informational / Commercial,https://pyvpn.blog/blog/vpn-vs-airport-guide/,Blog Article,P0,VPN和机场有什么区别？2026年VPN机场节点选择全解析 - pyvpn.blog,VPN 与机场有什么区别？如何按需求选择
+vpn节点,Informational / Commercial,https://pyvpn.blog/recommend/stable/,Topic Page,P0,稳定VPN节点推荐与线路类型解析（IEPL/BGP/直连对比）- pyvpn.blog,稳定 VPN 节点推荐与线路架构指南
+vpn推荐,Commercial Investigation,https://pyvpn.blog/compare/,Comparison Tool,P0,VPN推荐横向对比工具：价格、协议、设备数与流媒体一目了然 - pyvpn.blog,VPN 与机场服务横向对比工具
+低预算机场推荐,Commercial Investigation,https://pyvpn.blog/recommend/budget/,Topic Page,P1,低预算机场与免费方案推荐：月付10元到35元区间分析 - pyvpn.blog,低预算机场与高性价比入门方案推荐
+高端专线机场,Commercial Investigation,https://pyvpn.blog/recommend/premium/,Topic Page,P1,高端专线机场与IPLC/IEPL线路解析：适合办公与高稳需求 - pyvpn.blog,高端专线机场与高隐私服务推荐
+AI专用机场节点,Commercial Investigation,https://pyvpn.blog/recommend/ai/,Topic Page,P1,ChatGPT与Claude可用节点选择指南：AI专用VPN与IP纯净度 - pyvpn.blog,AI 服务专用节点与纯净 IP 选择指南
+流媒体解锁机场,Commercial Investigation,https://pyvpn.blog/recommend/streaming/,Topic Page,P1,Netflix与YouTube 4K流媒体解锁VPN推荐与地区选择 - pyvpn.blog,流媒体解锁 VPN 与机场节点选购指南
+低预算VPN排行榜,Commercial Investigation,https://pyvpn.blog/ranking/budget/,Ranking Page,P1,2026低预算VPN与入门方案排行榜（按月付门槛排序）- pyvpn.blog,2026 低预算 VPN 与入门方案排行榜
+稳定性排行榜,Commercial Investigation,https://pyvpn.blog/ranking/stable/,Ranking Page,P1,稳定性优先服务排行榜：协议抗封锁与多节点容灾能力对比 - pyvpn.blog,稳定性优先服务与抗审查协议排行榜
+Windows机场教程,Tutorial,https://pyvpn.blog/guides/windows/,Guide Page,P1,Windows电脑VPN与Clash代理客户端配置教程（2026图文版）- pyvpn.blog,Windows 代理客户端与 VPN 配置教程
+Android机场教程,Tutorial,https://pyvpn.blog/guides/android/,Guide Page,P1,Android安卓手机梯子与Clash Meta客户端使用教程 - pyvpn.blog,Android 安卓端代理与 VPN 使用教程
+iOS机场教程,Tutorial,https://pyvpn.blog/guides/ios/,Guide Page,P1,iOS苹果iPhone Shadowrocket小火箭与VPN配置教程 - pyvpn.blog,iOS iPhone 客户端配置与美区账号说明
+macOS机场教程,Tutorial,https://pyvpn.blog/guides/macos/,Guide Page,P1,macOS苹果电脑Clash Verge Rev与WireGuard配置教程 - pyvpn.blog,macOS 苹果电脑代理与 VPN 配置教程
+Mullvad VPN评测,Review,https://pyvpn.blog/review/mullvad/,Review Page,P1,Mullvad VPN 2026深度资料评测：€5固定月付、隐私设计与局限性 - pyvpn.blog,Mullvad VPN 深度资料评测
+Proton VPN评测,Review,https://pyvpn.blog/review/proton-vpn/,Review Page,P1,Proton VPN 2026深度资料评测：免费无限流量与Stealth协议分析 - pyvpn.blog,Proton VPN 深度资料评测
+IVPN评测,Review,https://pyvpn.blog/review/ivpn/,Review Page,P2,IVPN 2026深度资料评测：极客隐私与抗量子WireGuard解析 - pyvpn.blog,IVPN 深度资料评测
+Windscribe评测,Review,https://pyvpn.blog/review/windscribe/,Review Page,P2,Windscribe 2026深度资料评测：每月10GB免费额度与自定义套餐 - pyvpn.blog,Windscribe 深度资料评测
+Surfshark评测,Review,https://pyvpn.blog/review/surfshark/,Review Page,P2,Surfshark 2026深度资料评测：不限设备数与长周期低价策略 - pyvpn.blog,Surfshark 深度资料评测
+如何挑选不跑路机场,Informational,https://pyvpn.blog/blog/how-to-avoid-scam-airports/,Blog Article,P1,如何挑选不跑路的机场？2026避坑清单与风险识别指南 - pyvpn.blog,如何挑选不跑路的机场？避坑清单与风险识别
+机场每GB单价怎么算,Informational,https://pyvpn.blog/blog/how-to-calculate-gb-cost/,Blog Article,P1,机场套餐每GB单价怎么算？倍率流量与年付陷阱解析 - pyvpn.blog,机场套餐每 GB 单价与倍率流量计算指南
+机场常用协议对比,Informational,https://pyvpn.blog/blog/proxy-protocols-explained/,Blog Article,P1,Shadowsocks、VLESS、Trojan、Hysteria2与WireGuard协议对比 - pyvpn.blog,主流代理与 VPN 协议对比指南
+流媒体与AI对IP的要求,Informational,https://pyvpn.blog/blog/ip-purity-for-ai-streaming/,Blog Article,P2,为什么ChatGPT提示访问受限？AI与流媒体对节点IP的要求 - pyvpn.blog,AI 与流媒体服务对节点 IP 纯净度的要求
+什么是IEPL和IPLC专线,Glossary,https://pyvpn.blog/glossary/iepl-iplc/,Glossary Page,P2,什么是IEPL和IPLC专线？与普通BGP直连中转节点有什么区别 - pyvpn.blog,什么是 IEPL 和 IPLC 专线？
+什么是流量倍率,Glossary,https://pyvpn.blog/glossary/traffic-multiplier/,Glossary Page,P2,机场节点1x、2x、0.5x流量倍率是什么意思？如何影响实际流量 - pyvpn.blog,什么是机场节点流量倍率？
+什么是订阅链接,Glossary,https://pyvpn.blog/glossary/subscription-link/,Glossary Page,P2,什么是机场订阅链接（Subscription URL）？安全使用注意事项 - pyvpn.blog,什么是机场订阅链接？
+什么是流媒体解锁,Glossary,https://pyvpn.blog/glossary/streaming-unlock/,Glossary Page,P2,什么是流媒体解锁？原生IP与DNS解锁原理说明 - pyvpn.blog,什么是流媒体解锁？
