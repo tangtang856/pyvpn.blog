@@ -8,7 +8,7 @@
 
   if (!selectEl || !tableWrap) return;
 
-  var selectedIds = ["mullvad", "proton-vpn", "windscribe"];
+  var selectedIds = ["yinxingren", "breezenet", "flashleap"];
 
   // Populate select options
   data.forEach(function (item) {
@@ -63,7 +63,7 @@
       { label: "流媒体支持", fn: function (x) { return x.streamingSupport; } },
       { label: "核心优点", fn: function (x) { return "<ul><li>" + x.advantages.join("</li><li>") + "</li></ul>"; } },
       { label: "注意事项", fn: function (x) { return "<ul><li>" + x.disadvantages.join("</li><li>") + "</li></ul>"; } },
-      { label: "详情评测", fn: function (x) { return '<a class="btn btn-outline btn-sm" href="../review/' + x.slug + '/index.html">查看评测</a> <a class="btn btn-primary btn-sm" href="../airport/' + x.slug + '/index.html">品牌档案</a>'; } }
+      { label: "详情评测", fn: function (x) { return '<a class="btn btn-outline btn-sm" href="../review/' + x.slug + '/index.html">查看评测</a> <a class="btn btn-primary btn-sm" href="' + x.affiliateUrl + '" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网</a>'; } }
     ];
 
     var html = "<table><thead><tr><th>对比维度</th>";
